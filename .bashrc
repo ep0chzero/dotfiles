@@ -146,7 +146,7 @@ alias rm='rm -i'
 alias config="/usr/bin/git --git-dir=$HOME/dotfiles --work-tree=$HOME"
 alias sudo='doas'
 alias vim="nvim"
-alias gpush="git push git@github.com:darkxdd/dotfiles.git"
+alias gpush="git push git@github.com:ep0chzero/dotfiles.git"
 alias kitty='LIBGL_ALWAYS_SOFTWARE=1 kitty'
 # Alias definitions.
 # You may want to put all your additions into a separate file like
